@@ -1,4 +1,4 @@
-# Swoop Funding UI Test Automation Framework
+Funding UI Test Automation Framework
 
 An end-to-end UI test automation framework built with **Cypress** and JavaScript using the **Page Object Model (POM)** design pattern. It validates core funding onboarding workflows on the [Swoop Funding](https://swoopfunding.com) web application, separating element locators, reusable browser utilities, test data fixtures, and test specifications for maintainability and scalability.
 
